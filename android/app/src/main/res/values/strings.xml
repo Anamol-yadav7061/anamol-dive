@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Anamol Dive</string>
+    <string name="accessibility_service_description">Anamol Dive uses Accessibility to read the screen and perform taps, typing, and scrolling for you. It never reads passwords or OTPs.</string>
+</resources>
